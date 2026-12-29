@@ -1,9 +1,7 @@
-- 👋 Hi, I’m Vitaliy Zaytsev
-- 👀 I’m interested in fixing and improving things
-- 🌱 I’m currently learning k8s
-- 📫 How to reach me: PM
+### Hi, I’m Vitaliy Zaytsev
 
-<!---
-kroleg/kroleg is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m a senior backend engineer. I build APIs, event-driven services, and developer tools with TypeScript and Node.js.
+
+Outside work, I run a [homelab](https://github.com/kroleg/homelab) and tinker with mechanical keyboards.
+
+[Website](https://kroleg.github.io) · [LinkedIn](https://www.linkedin.com/in/vitaliy-zaytsev-senior-backend) · [Email](mailto:vitaliy.zaytsev.tech@gmail.com)
